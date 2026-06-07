@@ -1,4 +1,4 @@
-# Lab — Audit de Sécurité Mobile : BeVigil, Yaazhini et OWASP MASVS
+# Lab 8 — Audit de Sécurité Mobile : BeVigil, Yaazhini et OWASP MASVS
 
 **Auteur :** DOSSAH Yao Landry  
 **Filière :** Génie CyberDefense et Systèmes de Télécommunications Embarquées (GCDSTE)  
